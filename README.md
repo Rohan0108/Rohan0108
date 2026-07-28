@@ -33,8 +33,8 @@ I work mainly in **Python** and **Power BI**, focusing on three things:
 
 ## 📫 Get in touch
 
-- 📧 Email: [your email]
-- 💼 LinkedIn: [your LinkedIn URL]
+- 📧 Email: rohanmathew1999@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/rohan-madathil-a51553186/
 
 <!--
   Optional: add a GitHub stats card once your repos are up (works automatically):
