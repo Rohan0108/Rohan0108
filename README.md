@@ -43,12 +43,6 @@ A few things I've delivered:
 
 ---
 
-## 📊 GitHub Stats
-
-![Rohan's GitHub stats](https://github-readme-stats.vercel.app/api?username=Rohan0108&show_icons=true&hide_border=true)
-
----
-
 ## 📫 Get in touch
 
 - 📧 **Email:** rohanmathew1999@gmail.com
